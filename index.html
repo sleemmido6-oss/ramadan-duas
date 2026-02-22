@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أدعية وأذكار رمضان | TITO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Amiri', serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            min-height: 100vh; color: #fff; overflow-x: hidden;
+        }
+
+        /* خلفية النجوم */
+        .stars { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+        .star { position: absolute; width: 2px; height: 2px; background: #fff; border-radius: 50%; animation: twinkle 2s infinite ease-in-out; }
+        @keyframes twinkle { 0%, 100% { opacity: 0.3; transform: scale(1); } 50% { opacity: 1; transform: scale(1.3); } }
+
+        /* الهيدر */
+        header { text-align: center; padding: 60px 20px; position: relative; z-index: 1; }
+        .logo { font-size: 4.5rem; margin-bottom: 10px; text-shadow: 0 0 20px #ffd700; }
+        h1 { font-size: 3rem; background: linear-gradient(45deg, #ffd700, #ffec8b, #ffd700); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px; }
+        .sali-ala-nabi { font-size: 1.8rem; color: #ffd700; margin: 20px 0; font-weight: bold; text-shadow: 0 0 10px rgba(255,215,0,0.5); }
+        .creator-badge { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 12px 30px; border-radius: 50px; display: inline-flex; align-items: center; gap: 10px; box-shadow: 0 10px 30px rgba(102,126,234,0.3); }
+        .footer-name { color: #ffd700; font-weight: bold; font-size: 1.3rem; }
+
+        /* الفواصل */
+        .divider { height: 2px; background: linear-gradient(90deg, transparent, #ffd700, transparent); margin: 40px 0; position: relative; }
+        .divider::before { content: '☪'; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #1a1a2e; padding: 0 20px; color: #ffd700; font-size: 1.5rem; }
+
+        /* البطاقات */
+        .duas-container { max-width: 900px; margin: 0 auto; padding: 20px; position: relative; z-index: 1; }
+        .dua-card { background: rgba(255,255,255,0.05); backdrop-filter: blur(10px); border-radius: 20px; padding: 35px; margin: 25px 0; border: 1px solid rgba(255,215,0,0.2); transition: 0.4s; }
+        .dua-card:hover { transform: translateY(-8px); border-color: #ffd700; background: rgba(255,255,255,0.08); }
+        .dua-title { color: #ffd700; font-size: 1.7rem; margin-bottom: 15px; font-weight: bold; }
+        .dua-arabic { font-size: 2rem; line-height: 1.8; text-align: center; padding: 25px; background: rgba(0,0,0,0.2); border-radius: 15px; margin: 15px 0; font-weight: bold; border-right: 5px solid #ffd700; }
+        .dua-info { color: #aaa; font-size: 1.1rem; padding-top: 15px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; justify-content: space-between; font-style: italic; }
+
+        .moon { position: fixed; top: 40px; right: 40px; width: 80px; height: 80px; background: radial-gradient(circle at 30% 30%, #fffacd, #ffd700); border-radius: 50%; box-shadow: 0 0 50px rgba(255,215,0,0.4); z-index: -1; }
+        footer { text-align: center; padding: 50px 20px; z-index: 1; position: relative; }
+    </style>
+</head>
+<body>
+    <div class="stars" id="stars"></div>
+    <div class="moon"></div>
+
+    <header>
+        <div class="logo">🌙</div>
+        <h1>أدعية وأذكار رمضان</h1>
+        <div class="sali-ala-nabi">✨ ﷺ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ ✨</div>
+        <div class="creator-badge">
+            <span>By: </span>
+            <span class="footer-name">TITO</span>
+        </div>
+    </header>
+
+    <div class="divider"></div>
+
+    <div class="duas-container">
+        <div class="dua-card">
+            <div class="dua-title">🤲 دعاء نية الصيام</div>
+            <div class="dua-arabic">اللَّهُمَّ إِنِّي نَوَيْتُ أَنْ أَصُومَ رَمَضَانَ إِيمَاناً وَاحْتِسَاباً فَتَقَبَّلْهُ مِنِّي</div>
+            <div class="dua-info"><span>لماذا؟</span> <span>لتجديد النية الخالصة لله</span></div>
+        </div>
+
+        <div class="dua-card">
+            <div class="dua-title">🤲 عند الإفطار</div>
+            <div class="dua-arabic">ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ</div>
+            <div class="dua-info"><span>المرجع:</span> <span>سنن أبي داود</span></div>
+        </div>
+
+        <div class="dua-card">
+            <div class="dua-title">🤲 دعاء ليلة القدر</div>
+            <div class="dua-arabic">اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي</div>
+            <div class="dua-info"><span>الفضل:</span> <span>طلب العفو الشامل من الله</span></div>
+        </div>
+
+        <div class="dua-card">
+            <div class="dua-title">✨ ذكر عظيم</div>
+            <div class="dua-arabic">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ</div>
+            <div class="dua-info"><span>لماذا؟</span> <span>كلمتان خفيفتان على اللسان ثقيلتان في الميزان</span></div>
+        </div>
+
+        <div class="dua-card">
+            <div class="dua-title">🤲 طلب المغفرة</div>
+            <div class="dua-arabic">رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا</div>
+            <div class="dua-info"><span>المرجع:</span> <span>القرآن الكريم</span></div>
+        </div>
+
+        <div class="dua-card">
+            <div class="dua-title">🤲 دعاء الرزق</div>
+            <div class="dua-arabic">اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ</div>
+            <div class="dua-info"><span>لماذا؟</span> <span>لقضاء الدين وسعة الرزق</span></div>
+        </div>
+
+        <div class="dua-card">
+            <div class="dua-title">✨ سيد الاستغفار</div>
+            <div class="dua-arabic">اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ</div>
+            <div class="dua-info"><span>الفضل:</span> <span>من قاله بيقين دخل الجنة</span></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="divider"></div>
+        <div class="sali-ala-nabi">ﷺ صَلِّ عَلَى نَبِيِّنَا مُحَمَّدٍ ﷺ</div>
+        <p style="margin-top: 20px;">Developed by <span class="footer-name">TITO</span></p>
+    </footer>
+
+    <script>
+        const starsContainer = document.getElementById('stars');
+        for (let i = 0; i < 150; i++) {
+            const star = document.createElement('div');
+            star.className = 'star';
+            star.style.left = Math.random() * 100 + '%';
+            star.style.top = Math.random() * 100 + '%';
+            star.style.animationDelay = Math.random() * 2 + 's';
+            starsContainer.appendChild(star);
+        }
+    </script>
+</body>
+</html>
